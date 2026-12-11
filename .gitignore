@@ -1,0 +1,14 @@
+build/
+Debug/
+Release/
+x64/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog/
+*.log
+*.recipe
+*.vcxproj.user
+.vs/
